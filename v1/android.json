@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "versionCode": 11,
-  "size": 54240857,
-  "sha256": "441194e4fbcf2eacdba2cd9638d4773f9d158591cc80062e8e3108dc800d025d",
-  "url": "https://github.com/tridaga-dev/tellykit-support/releases/download/android-v1.0.0-11/TellyKit-1.0.0-11-android.apk",
-  "signatureBase64": "E/+avaJrU8ot8/zq8lK0C9MdswKGBsHaTFjLOJm3S80lGYFc/ZSqh+6EZm/6qXgcirm7mvbwpoU5pA7HxxeeAg=="
+  "versionCode": 15,
+  "size": 54363737,
+  "sha256": "f9e2e8a11aebd1b9936a26eb6be4faef3efac119197474721c1ca64db66e7d26",
+  "url": "https://github.com/tridaga-dev/tellykit-support/releases/download/android-v1.0.0-15/TellyKit-1.0.0-15-android.apk",
+  "signatureBase64": "JgVA0RWQ5UI5xV2B4eHBzCsGNO+hToCeEujokqTl9+C4eKlxSTEW8CMuRxiAMtgx3DZBAw11KZ2SpsPNgUdFBA=="
 }
