@@ -62,7 +62,7 @@ if(store)store.onclick=async e=>{
       msg.textContent='Доступность зависит от страны вашего Apple ID.';
       location.assign(store.dataset.store);
     }else{
-      msg.textContent='Apple пока не опубликовала карточку. Проверьте позже. Оболочку для телевизора уже можно скачать отдельно.';
+      msg.textContent='Apple пока не опубликовала карточку. Проверьте позже. Версии для Android доступны на этой странице.';
     }
   }catch{
     msg.textContent='Не удалось связаться с магазином. Попробуйте позже или ';
